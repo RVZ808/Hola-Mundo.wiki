@@ -1,0 +1,2 @@
+Welcome to the Hola-Mundo wiki!
+Sin energia electrica no puede funcionar nuestras sociedades modernas sin detenernos a pensar que nos empujan a otro sistema economico del dinero digital y nuestra dependencia de la interconectividad, el internet y la dependencia de quienes controlen las corporaciones electricas en el futuro 
